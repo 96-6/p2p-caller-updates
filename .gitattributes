@@ -1,2 +1,6 @@
 *.apk binary
+*.exe binary
 /latest.properties -text
+/windows.properties -text
+/p2p-caller-0.10.3-19.apk export-ignore
+/p2p-caller-0.10.4-20.apk export-ignore

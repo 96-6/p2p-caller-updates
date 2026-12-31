@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="232" height="64" viewBox="0 0 232 64" role="img" aria-label="Download for Android">
+  <rect width="232" height="64" rx="15" fill="#087569"/>
+  <g fill="none" stroke="#fff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="24" y="14" width="23" height="36" rx="5"/><path d="M33 18h5m-4 27h3"/>
+    <path d="M202 21v16m-7-7 7 7 7-7m-17 10v3h20v-3"/>
+  </g>
+  <g font-family="Segoe UI,Arial,sans-serif" font-weight="600" fill="#fff">
+    <text x="70" y="30" font-size="20">Android</text>
+    <text x="70" y="47" font-size="12" letter-spacing=".8" fill-opacity=".88">8.0+ · APK</text>
+  </g>
+</svg>
